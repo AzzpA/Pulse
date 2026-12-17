@@ -1,0 +1,23 @@
+# Local test outputs contain process lists, screenshots and build tools.
+/check/
+/dist/
+/artifacts/
+/assets/Pulse-logo-prompt.txt
+*.exe
+*.pdb
+*.user
+*.suo
+*.log
+*.bak
+*.zip
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.vs/
+.vscode/
+bin/
+obj/
+Thumbs.db
+.DS_Store
